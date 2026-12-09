@@ -1,0 +1,9 @@
+Package: com.example.quartzcoremlbb
+Name: QuartzCore MLBB Optimizer
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Conservative CADisplayLink frame-rate request clamp for Mobile Legends on 60 Hz devices.
+Maintainer: Your Name
+Author: Your Name
+Section: Tweaks
+Depends: mobilesubstrate
